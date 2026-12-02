@@ -1,0 +1,107 @@
+{
+  "schema": 1,
+  "project": {
+    "id": "orca",
+    "name": "Orca",
+    "ticker": "ORCA",
+    "category": "liquidity",
+    "site": "https://www.orca.so",
+    "org": "orca-so"
+  },
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T01:14:37.230Z",
+  "source": "live",
+  "sample": false,
+  "founder": {
+    "known": false,
+    "count": 0,
+    "priors": [],
+    "names": [],
+    "source": null
+  },
+  "code": {
+    "org": "orca-so",
+    "ok": true,
+    "error": null,
+    "repos": [
+      {
+        "name": "whirlpool-tx-replayer",
+        "url": "https://github.com/orca-so/whirlpool-tx-replayer",
+        "language": "Rust",
+        "stars": 66,
+        "archived": false,
+        "pushedAt": "2026-11-30T04:51:07Z",
+        "commits90d": 3,
+        "commitsCapped": false,
+        "releases90d": 0,
+        "latestRelease": null,
+        "latestReleaseAt": null,
+        "errors": []
+      },
+      {
+        "name": "whirlpools",
+        "url": "https://github.com/orca-so/whirlpools",
+        "language": "TypeScript",
+        "stars": 570,
+        "archived": false,
+        "pushedAt": "2026-11-03T07:30:15Z",
+        "commits90d": 7,
+        "commitsCapped": false,
+        "releases90d": 0,
+        "latestRelease": "v1.0.2",
+        "latestReleaseAt": "2025-01-03T19:40:40Z",
+        "errors": []
+      }
+    ],
+    "totals": {
+      "stars": 636,
+      "commits90d": 10,
+      "contributors90d": 2,
+      "releases90d": 0,
+      "totalRepos": 2,
+      "activeRepos": 2,
+      "archivedRepos": 0
+    }
+  },
+  "programs": [
+    {
+      "project": "orca",
+      "address": "whirLbMiicVdio4qvUfM5KAg6Ct8VwpYzGff3uctyCc",
+      "exists": true,
+      "verified": true,
+      "executable": true,
+      "owner": "BPFLoaderUpgradeab1e11111111111111111111111",
+      "recentSignatures": 1000,
+      "signaturesWithin90d": 1000,
+      "activityWithin90d": true,
+      "lastActivityAt": "2026-12-01T01:13:01.000Z",
+      "error": null,
+      "checkedAt": "2026-12-01T01:13:02.080Z"
+    }
+  ],
+  "shipped": {
+    "releases90d": 0,
+    "latestRelease": "v1.0.2",
+    "latestReleaseAt": "2025-01-03T19:40:40Z",
+    "activePrograms": 1,
+    "siteUp": true
+  },
+  "provenance": [
+    {
+      "field": "code",
+      "source": "github",
+      "ok": true,
+      "note": "top 2 repos by push date"
+    },
+    {
+      "field": "site",
+      "source": "http",
+      "ok": true,
+      "note": "HTTP 200"
+    }
+  ],
+  "discovery": {
+    "verifiedPrograms": 1,
+    "programsChecked": 1
+  }
+}

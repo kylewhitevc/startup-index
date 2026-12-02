@@ -1,0 +1,109 @@
+{
+  "schema": 1,
+  "project": {
+    "id": "kamino",
+    "name": "Kamino",
+    "ticker": "KMNO",
+    "category": "lending",
+    "site": "https://kamino.com",
+    "org": "Kamino-Finance"
+  },
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T01:14:37.030Z",
+  "source": "live",
+  "sample": false,
+  "founder": {
+    "known": true,
+    "count": 1,
+    "priors": [],
+    "names": [
+      "Marius Ciubotariu"
+    ],
+    "source": "public interviews"
+  },
+  "code": {
+    "org": "Kamino-Finance",
+    "ok": true,
+    "error": null,
+    "repos": [
+      {
+        "name": "klend",
+        "url": "https://github.com/Kamino-Finance/klend",
+        "language": "Rust",
+        "stars": 187,
+        "archived": false,
+        "pushedAt": "2026-11-27T12:50:37Z",
+        "commits90d": 6,
+        "commitsCapped": false,
+        "releases90d": 3,
+        "latestRelease": "release/v1.28.0",
+        "latestReleaseAt": "2026-11-06T14:29:29Z",
+        "errors": []
+      },
+      {
+        "name": "scope",
+        "url": "https://github.com/Kamino-Finance/scope",
+        "language": "Rust",
+        "stars": 91,
+        "archived": false,
+        "pushedAt": "2026-11-27T06:01:58Z",
+        "commits90d": 8,
+        "commitsCapped": false,
+        "releases90d": 4,
+        "latestRelease": "release/v0.45.0",
+        "latestReleaseAt": "2026-11-05T11:10:03Z",
+        "errors": []
+      }
+    ],
+    "totals": {
+      "stars": 278,
+      "commits90d": 14,
+      "contributors90d": 4,
+      "releases90d": 7,
+      "totalRepos": 2,
+      "activeRepos": 2,
+      "archivedRepos": 0
+    }
+  },
+  "programs": [
+    {
+      "project": "kamino",
+      "address": "KLend2g3cP87fffoy8q1mQqGKjrxjC8boSyAYavgmjD",
+      "exists": true,
+      "verified": true,
+      "executable": true,
+      "owner": "BPFLoaderUpgradeab1e11111111111111111111111",
+      "recentSignatures": 1000,
+      "signaturesWithin90d": 1000,
+      "activityWithin90d": true,
+      "lastActivityAt": "2026-12-01T01:12:59.000Z",
+      "error": null,
+      "checkedAt": "2026-12-01T01:13:01.931Z"
+    }
+  ],
+  "shipped": {
+    "releases90d": 7,
+    "latestRelease": "release/v1.28.0",
+    "latestReleaseAt": "2026-11-06T14:29:29Z",
+    "activePrograms": 1,
+    "siteUp": null
+  },
+  "provenance": [
+    {
+      "field": "code",
+      "source": "github",
+      "ok": true,
+      "note": "top 2 repos by push date"
+    },
+    {
+      "field": "site",
+      "source": "http",
+      "ok": false,
+      "note": "HTTP 403 (not treated as down)"
+    }
+  ],
+  "discovery": {
+    "verifiedPrograms": 1,
+    "programsChecked": 1
+  }
+}
