@@ -1,0 +1,153 @@
+{
+  "schema": 1,
+  "updated": "2026-12-01",
+  "note": "The registry is the editorial layer. GitHub orgs and program addresses are machine-verifiable; founder records are hand-maintained and carry a source note. Program addresses are only counted once `npm run verify` confirms them on chain.",
+  "projects": [
+    {
+      "id": "jupiter",
+      "name": "Jupiter",
+      "ticker": "JUP",
+      "category": "liquidity",
+      "site": "https://jup.ag",
+      "github": { "org": "jup-ag" },
+      "programs": ["JUP6LkbZbjS1jKKwapdHNy74zcZ3tLUZoi5QNyVTaV4"],
+      "founders": [
+        {
+          "name": "Ben Chow",
+          "role": "co-founder",
+          "prior": [
+            { "name": "Mercurial Finance", "status": "acquired", "year": 2022 }
+          ],
+          "source": "public interviews"
+        }
+      ]
+    },
+    {
+      "id": "drift",
+      "name": "Drift",
+      "ticker": "DRIFT",
+      "category": "perps",
+      "site": "https://drift.trade",
+      "github": { "org": "drift-labs" },
+      "programs": ["dRiftyHA39MWEi3m9aunc5MzRF1JYuBsbn6VPcn33UH"],
+      "founders": [
+        { "name": "Cindy Leow", "role": "co-founder", "prior": [], "source": "public interviews" }
+      ]
+    },
+    {
+      "id": "kamino",
+      "name": "Kamino",
+      "ticker": "KMNO",
+      "category": "lending",
+      "site": "https://kamino.com",
+      "github": { "org": "Kamino-Finance" },
+      "programs": ["KLend2g3cP87fffoy8q1mQqGKjrxjC8boSyAYavgmjD"],
+      "founders": [
+        { "name": "Marius Ciubotariu", "role": "co-founder", "prior": [], "source": "public interviews" }
+      ]
+    },
+    {
+      "id": "orca",
+      "name": "Orca",
+      "ticker": "ORCA",
+      "category": "liquidity",
+      "site": "https://www.orca.so",
+      "github": { "org": "orca-so" },
+      "programs": ["whirLbMiicVdio4qvUfM5KAg6Ct8VwpYzGff3uctyCc"],
+      "founders": []
+    },
+    {
+      "id": "meteora",
+      "name": "Meteora",
+      "ticker": "MET",
+      "category": "liquidity",
+      "site": "https://meteora.ag",
+      "github": { "org": "MeteoraAg" },
+      "programs": ["LBUZKhRxPF3XUpBCjp4YzTKgLccjZhTSDM9YuVaPwxo"],
+      "founders": [
+        {
+          "name": "Ben Chow",
+          "role": "co-founder",
+          "prior": [
+            { "name": "Mercurial Finance", "status": "acquired", "year": 2022 }
+          ],
+          "source": "public interviews"
+        }
+      ]
+    },
+    {
+      "id": "raydium",
+      "name": "Raydium",
+      "ticker": "RAY",
+      "category": "liquidity",
+      "site": "https://raydium.io",
+      "github": { "org": "raydium-io" },
+      "programs": ["675kPX9MHTjS2zt1qfr1NYHuzeLXfQM9H24wFSUt1Mp8"],
+      "founders": []
+    },
+    {
+      "id": "squads",
+      "name": "Squads",
+      "ticker": "SQDS",
+      "category": "infrastructure",
+      "site": "https://squads.xyz",
+      "github": { "org": "Squads-Protocol" },
+      "programs": [],
+      "founders": [
+        { "name": "Stepan Simkin", "role": "co-founder", "prior": [], "source": "public interviews" }
+      ]
+    },
+    {
+      "id": "phoenix",
+      "name": "Phoenix",
+      "ticker": "PHX",
+      "category": "perps",
+      "site": "https://www.phoenix.trade",
+      "github": { "org": "Ellipsis-Labs" },
+      "programs": [],
+      "founders": []
+    },
+    {
+      "id": "helius",
+      "name": "Helius",
+      "ticker": "HELIUS",
+      "category": "infrastructure",
+      "site": "https://www.helius.dev",
+      "github": { "org": "helius-labs" },
+      "programs": [],
+      "founders": [
+        { "name": "Mert Mumtaz", "role": "co-founder", "prior": [], "source": "public interviews" }
+      ]
+    },
+    {
+      "id": "sanctum",
+      "name": "Sanctum",
+      "ticker": "CLOUD",
+      "category": "staking",
+      "site": "https://sanctum.so",
+      "github": { "org": "igneous-labs" },
+      "programs": [],
+      "founders": []
+    },
+    {
+      "id": "jito",
+      "name": "Jito",
+      "ticker": "JTO",
+      "category": "infrastructure",
+      "site": "https://www.jito.network",
+      "github": { "org": "jito-foundation" },
+      "programs": [],
+      "founders": []
+    },
+    {
+      "id": "tensor",
+      "name": "Tensor",
+      "ticker": "TNSR",
+      "category": "nft",
+      "site": "https://www.tensor.trade",
+      "github": { "org": "tensor-foundation" },
+      "programs": [],
+      "founders": []
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "updatedAt": "2026-12-01T01:16:49.583Z",
+  "rpc": "https://api.mainnet-beta.solana.com",
+  "programs": {
+    "jupiter:JUP6LkbZbjS1jKKwapdHNy74zcZ3tLUZoi5QNyVTaV4": {
+      "project": "jupiter",
+      "address": "JUP6LkbZbjS1jKKwapdHNy74zcZ3tLUZoi5QNyVTaV4",
+      "exists": true,
+      "verified": true,
+      "executable": true,
+      "owner": "BPFLoaderUpgradeab1e11111111111111111111111",
+      "recentSignatures": 1000,
+      "signaturesWithin90d": 1000,
+      "activityWithin90d": true,
+      "lastActivityAt": "2026-12-01T01:16:48.000Z",
+      "error": null,
+      "checkedAt": "2026-12-01T01:16:48.562Z"
+    },
+    "drift:dRiftyHA39MWEi3m9aunc5MzRF1JYuBsbn6VPcn33UH": {
+      "project": "drift",
+      "address": "dRiftyHA39MWEi3m9aunc5MzRF1JYuBsbn6VPcn33UH",
+      "exists": true,
+      "verified": true,
+      "executable": true,
+      "owner": "BPFLoaderUpgradeab1e11111111111111111111111",
+      "recentSignatures": 1000,
+      "signaturesWithin90d": 1000,
+      "activityWithin90d": true,
+      "lastActivityAt": "2026-12-01T00:45:05.000Z",
+      "error": null,
+      "checkedAt": "2026-12-01T01:16:48.951Z"
+    },
+    "kamino:KLend2g3cP87fffoy8q1mQqGKjrxjC8boSyAYavgmjD": {
+      "project": "kamino",
+      "address": "KLend2g3cP87fffoy8q1mQqGKjrxjC8boSyAYavgmjD",
+      "exists": true,
+      "verified": true,
+      "executable": true,
+      "owner": "BPFLoaderUpgradeab1e11111111111111111111111",
+      "recentSignatures": 1000,
+      "signaturesWithin90d": 1000,
+      "activityWithin90d": true,
+      "lastActivityAt": "2026-12-01T01:16:47.000Z",
+      "error": null,
+      "checkedAt": "2026-12-01T01:16:49.096Z"
+    },
+    "orca:whirLbMiicVdio4qvUfM5KAg6Ct8VwpYzGff3uctyCc": {
+      "project": "orca",
+      "address": "whirLbMiicVdio4qvUfM5KAg6Ct8VwpYzGff3uctyCc",
+      "exists": true,
+      "verified": true,
+      "executable": true,
+      "owner": "BPFLoaderUpgradeab1e11111111111111111111111",
+      "recentSignatures": 1000,
+      "signaturesWithin90d": 1000,
+      "activityWithin90d": true,
+      "lastActivityAt": "2026-12-01T01:16:48.000Z",
+      "error": null,
+      "checkedAt": "2026-12-01T01:16:49.266Z"
+    },
+    "meteora:LBUZKhRxPF3XUpBCjp4YzTKgLccjZhTSDM9YuVaPwxo": {
+      "project": "meteora",
+      "address": "LBUZKhRxPF3XUpBCjp4YzTKgLccjZhTSDM9YuVaPwxo",
+      "exists": true,
+      "verified": true,
+      "executable": true,
+      "owner": "BPFLoaderUpgradeab1e11111111111111111111111",
+      "recentSignatures": 1000,
+      "signaturesWithin90d": 1000,
+      "activityWithin90d": true,
+      "lastActivityAt": "2026-12-01T01:16:49.000Z",
+      "error": null,
+      "checkedAt": "2026-12-01T01:16:49.443Z"
+    },
+    "raydium:675kPX9MHTjS2zt1qfr1NYHuzeLXfQM9H24wFSUt1Mp8": {
+      "project": "raydium",
+      "address": "675kPX9MHTjS2zt1qfr1NYHuzeLXfQM9H24wFSUt1Mp8",
+      "exists": true,
+      "verified": true,
+      "executable": true,
+      "owner": "BPFLoaderUpgradeab1e11111111111111111111111",
+      "recentSignatures": 1000,
+      "signaturesWithin90d": 1000,
+      "activityWithin90d": true,
+      "lastActivityAt": "2026-12-01T01:16:49.000Z",
+      "error": null,
+      "checkedAt": "2026-12-01T01:16:49.582Z"
+    }
+  }
+}
