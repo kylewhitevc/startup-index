@@ -1,0 +1,116 @@
+{
+  "schema": 1,
+  "project": {
+    "id": "meteora",
+    "name": "Meteora",
+    "ticker": "MET",
+    "category": "liquidity",
+    "site": "https://meteora.ag",
+    "org": "MeteoraAg"
+  },
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T01:14:38.461Z",
+  "source": "live",
+  "sample": false,
+  "founder": {
+    "known": true,
+    "count": 1,
+    "priors": [
+      {
+        "name": "Mercurial Finance",
+        "status": "acquired",
+        "year": 2022,
+        "founder": "Ben Chow"
+      }
+    ],
+    "names": [
+      "Ben Chow"
+    ],
+    "source": "public interviews"
+  },
+  "code": {
+    "org": "MeteoraAg",
+    "ok": true,
+    "error": null,
+    "repos": [
+      {
+        "name": "damm-v2",
+        "url": "https://github.com/MeteoraAg/damm-v2",
+        "language": "TypeScript",
+        "stars": 114,
+        "archived": false,
+        "pushedAt": "2026-11-30T22:57:21Z",
+        "commits90d": 26,
+        "commitsCapped": false,
+        "releases90d": 0,
+        "latestRelease": null,
+        "latestReleaseAt": null,
+        "errors": []
+      },
+      {
+        "name": "docs",
+        "url": "https://github.com/MeteoraAg/docs",
+        "language": "MDX",
+        "stars": 10,
+        "archived": false,
+        "pushedAt": "2026-11-30T20:27:12Z",
+        "commits90d": 100,
+        "commitsCapped": true,
+        "releases90d": 0,
+        "latestRelease": null,
+        "latestReleaseAt": null,
+        "errors": []
+      }
+    ],
+    "totals": {
+      "stars": 124,
+      "commits90d": 126,
+      "contributors90d": 5,
+      "releases90d": 0,
+      "totalRepos": 2,
+      "activeRepos": 2,
+      "archivedRepos": 0
+    }
+  },
+  "programs": [
+    {
+      "project": "meteora",
+      "address": "LBUZKhRxPF3XUpBCjp4YzTKgLccjZhTSDM9YuVaPwxo",
+      "exists": true,
+      "verified": true,
+      "executable": true,
+      "owner": "BPFLoaderUpgradeab1e11111111111111111111111",
+      "recentSignatures": 1000,
+      "signaturesWithin90d": 1000,
+      "activityWithin90d": true,
+      "lastActivityAt": "2026-12-01T01:13:01.000Z",
+      "error": null,
+      "checkedAt": "2026-12-01T01:13:02.233Z"
+    }
+  ],
+  "shipped": {
+    "releases90d": 0,
+    "latestRelease": null,
+    "latestReleaseAt": null,
+    "activePrograms": 1,
+    "siteUp": true
+  },
+  "provenance": [
+    {
+      "field": "code",
+      "source": "github",
+      "ok": true,
+      "note": "top 2 repos by push date"
+    },
+    {
+      "field": "site",
+      "source": "http",
+      "ok": true,
+      "note": "HTTP 200"
+    }
+  ],
+  "discovery": {
+    "verifiedPrograms": 1,
+    "programsChecked": 1
+  }
+}

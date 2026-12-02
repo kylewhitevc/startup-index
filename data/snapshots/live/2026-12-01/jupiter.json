@@ -1,0 +1,116 @@
+{
+  "schema": 1,
+  "project": {
+    "id": "jupiter",
+    "name": "Jupiter",
+    "ticker": "JUP",
+    "category": "liquidity",
+    "site": "https://jup.ag",
+    "org": "jup-ag"
+  },
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T01:14:36.465Z",
+  "source": "live",
+  "sample": false,
+  "founder": {
+    "known": true,
+    "count": 1,
+    "priors": [
+      {
+        "name": "Mercurial Finance",
+        "status": "acquired",
+        "year": 2022,
+        "founder": "Ben Chow"
+      }
+    ],
+    "names": [
+      "Ben Chow"
+    ],
+    "source": "public interviews"
+  },
+  "code": {
+    "org": "jup-ag",
+    "ok": true,
+    "error": null,
+    "repos": [
+      {
+        "name": "docs",
+        "url": "https://github.com/jup-ag/docs",
+        "language": "MDX",
+        "stars": 13,
+        "archived": false,
+        "pushedAt": "2026-11-30T20:34:20Z",
+        "commits90d": 22,
+        "commitsCapped": false,
+        "releases90d": 0,
+        "latestRelease": null,
+        "latestReleaseAt": null,
+        "errors": []
+      },
+      {
+        "name": "earn-vaults-curators-sdk",
+        "url": "https://github.com/jup-ag/earn-vaults-curators-sdk",
+        "language": "Rust",
+        "stars": 0,
+        "archived": false,
+        "pushedAt": "2026-11-26T10:06:46Z",
+        "commits90d": 26,
+        "commitsCapped": false,
+        "releases90d": 0,
+        "latestRelease": null,
+        "latestReleaseAt": null,
+        "errors": []
+      }
+    ],
+    "totals": {
+      "stars": 13,
+      "commits90d": 48,
+      "contributors90d": 5,
+      "releases90d": 0,
+      "totalRepos": 2,
+      "activeRepos": 2,
+      "archivedRepos": 0
+    }
+  },
+  "programs": [
+    {
+      "project": "jupiter",
+      "address": "JUP6LkbZbjS1jKKwapdHNy74zcZ3tLUZoi5QNyVTaV4",
+      "exists": true,
+      "verified": true,
+      "executable": true,
+      "owner": "BPFLoaderUpgradeab1e11111111111111111111111",
+      "recentSignatures": 1000,
+      "signaturesWithin90d": 1000,
+      "activityWithin90d": true,
+      "lastActivityAt": "2026-12-01T01:13:00.000Z",
+      "error": null,
+      "checkedAt": "2026-12-01T01:13:01.414Z"
+    }
+  ],
+  "shipped": {
+    "releases90d": 0,
+    "latestRelease": null,
+    "latestReleaseAt": null,
+    "activePrograms": 1,
+    "siteUp": true
+  },
+  "provenance": [
+    {
+      "field": "code",
+      "source": "github",
+      "ok": true,
+      "note": "top 2 repos by push date"
+    },
+    {
+      "field": "site",
+      "source": "http",
+      "ok": true,
+      "note": "HTTP 200"
+    }
+  ],
+  "discovery": {
+    "verifiedPrograms": 1,
+    "programsChecked": 1
+  }
+}
