@@ -1,0 +1,8 @@
+node_modules/
+.cache/
+site/
+site-live/
+*.log
+.server.pid
+.DS_Store
+.env

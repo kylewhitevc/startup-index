@@ -1,0 +1,32 @@
+{
+  "name": "startup-index",
+  "version": "1.0.0",
+  "description": "An open index of Solana startups: founder history, shipped work, repository activity, and verified onchain programs, with a weekly shipped-work feed.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "startup-index": "./src/cli.js"
+  },
+  "files": [
+    "src",
+    "data/registry.json",
+    "docs"
+  ],
+  "scripts": {
+    "demo": "node src/cli.js demo",
+    "index": "node src/cli.js index --source fixtures",
+    "index:live": "node src/cli.js index --source live",
+    "feed": "node src/cli.js feed",
+    "cards": "node src/cli.js cards",
+    "brief": "node src/cli.js brief",
+    "build": "node src/cli.js build",
+    "serve": "node src/cli.js serve --port 4173",
+    "verify": "node src/cli.js verify",
+    "list": "node src/cli.js list",
+    "test": "node --test",
+    "deploy:check": "node deploy/check.js"
+  }
+}

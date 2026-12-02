@@ -1,0 +1,29 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Tests
+        run: node --test
+
+      - name: Build the index from the sample dataset
+        run: node src/cli.js demo
+
+      - name: Check the build produced every artifact
+        run: |
+          for f in site/index.html site/feed/index.html site/brief/index.html site/api/index.json data/cards/fixtures/jupiter.md data/briefs/fixtures; do
+            test -e "$f" || { echo "missing: $f"; exit 1; }
+          done
+          echo "build ok"
