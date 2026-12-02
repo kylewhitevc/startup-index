@@ -1,0 +1,51 @@
+{
+  "_about": "SYNTHETIC DATASET. These numbers are fabricated so the indexer, cards, and weekly feed can be run and reviewed without network access or a GitHub token. Every artifact generated from this file is stamped sample: true and carries a SAMPLE badge. Nothing here describes a real project's actual activity.",
+  "_fields": [
+    "commits90d",
+    "contributors90d",
+    "releases90d",
+    "siteUp",
+    "programVerified",
+    "signaturesSampled",
+    "daysSinceRelease",
+    "daysSinceActivity"
+  ],
+  "weeks": {
+    "2026-11-24": {
+      "jupiter": [330, 31, 1, 1, 1, 120000, 9, 0],
+      "drift": [280, 44, 1, 1, 1, 96000, 21, 0],
+      "kamino": [190, 26, 1, 1, 1, 88000, 33, 0],
+      "orca": [120, 18, 0, 1, 1, 54000, 64, 1],
+      "meteora": [305, 22, 2, 1, 1, 142000, 11, 0],
+      "raydium": [96, 15, 0, 1, 1, 61000, 48, 2],
+      "squads": [210, 20, 1, 1, 1, 39000, 18, 0],
+      "phoenix": [40, 6, 0, 1, 1, 12000, 120, 9],
+      "helius": [260, 28, 2, 1, 1, 30000, 8, 0],
+      "sanctum": [70, 11, 0, 1, 1, 21000, 40, 3],
+      "jito": [150, 25, 0, 1, 1, 45000, 55, 1]
+    },
+    "2026-12-01": {
+      "jupiter": [412, 37, 3, 1, 1, 184000, 2, 0],
+      "drift": [296, 45, 2, 1, 1, 101000, 5, 0],
+      "kamino": [234, 29, 2, 1, 1, 93000, 6, 0],
+      "orca": [131, 19, 0, 1, 1, 56000, 71, 1],
+      "meteora": [352, 24, 3, 1, 1, 158000, 4, 0],
+      "raydium": [101, 15, 1, 1, 1, 64000, 0, 0],
+      "squads": [268, 23, 2, 1, 1, 44000, 3, 0],
+      "phoenix": [18, 5, 0, 1, 1, 11500, 127, 14],
+      "helius": [240, 27, 1, 1, 1, 31000, 12, 0],
+      "sanctum": [74, 11, 0, 1, 1, 22000, 47, 4],
+      "jito": [168, 26, 0, 1, 0, 45000, 62, 9],
+      "tensor": [0, 0, 0, 0, 0, 0, 187, 127]
+    }
+  },
+  "_releaseNames": {
+    "jupiter": ["v6.0.12", "v6.0.13", "v6.0.14"],
+    "drift": ["v2.4.0", "v2.4.1"],
+    "kamino": ["v1.9.0", "v1.9.1"],
+    "meteora": ["dlmm-v0.9.0", "dlmm-v0.9.1", "dlmm-v0.10.0"],
+    "raydium": ["amm-v4.12.0"],
+    "squads": ["v4.2.0", "v4.3.0"],
+    "helius": ["sdk-v3.4.0"]
+  }
+}
