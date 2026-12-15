@@ -1,0 +1,43 @@
+name: US English sweep
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/us-english.yml]
+permissions:
+  contents: write
+jobs:
+  sweep:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rewrite British spellings
+        run: |
+          python3 - <<'PY'
+          import pathlib,re
+          P=dict(x.split(':') for x in '''labour:labor colour:color colours:colors favour:favor favorite:favorite behaviour:behavior honour:honor neighbour:neighbor centre:center centres:centers centrepiece:centerpiece programme:program programmes:programs organisation:organization recognise:recognize realise:realize analyse:analyze defence:defense offence:offense licence:license travelling:traveling cancelled:canceled labelled:labeled modelled:modeled whilst:while amongst:among ageing:aging grey:gray greys:grays greyish:grayish cheque:check catalogue:catalog towards:toward judgement:judgment sceptic:skeptic aluminium:aluminum jewellery:jewelry'''.split())
+          R=re.compile(r'\b('+'|'.join(sorted((k for k in P if P[k]!=k),key=len,reverse=True))+r')\b',re.I)
+          X=re.compile(r'https?://[^\s"<>]+|\b\w+(?:-\w+){2,}\b|Under Armour')
+          S=('.md','.html','.js','.css','.json','.txt','.yml','.py','.xml')
+          def sw(s):
+           h=[]
+           def k(m): h.append(m.group(0)); return '\x00%d\x00'%(len(h)-1)
+           s=X.sub(k,s)
+           def r(m):
+            w=m.group(0); n=P[w.lower()]
+            return n.upper() if w.isupper() else (n[0].upper()+n[1:] if w[0].isupper() else n)
+           s=R.sub(r,s)
+           for i,x in enumerate(h): s=s.replace('\x00%d\x00'%i,x)
+           return s
+          for f in pathlib.Path('.').rglob('*'):
+           if f.is_file() and f.suffix.lower() in S and '.git' not in f.parts and '.github' not in f.parts and 'node_modules' not in f.parts:
+            t=f.read_text(errors='ignore'); n='\n'.join(sw(l) for l in t.split('\n'))
+            if n!=t: f.write_text(n); print('rewrote',f)
+          PY
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet && exit 0
+          git commit -m "Use American spelling across the repo"
+          git push
