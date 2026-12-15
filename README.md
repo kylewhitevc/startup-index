@@ -122,7 +122,7 @@ Founder records carry a `source` string because they are editorial, not machine-
 Written against the Solana Foundation's four published criteria — public good, open source, only possible on Solana, clear use of funds:
 
 - [`docs/GRANT.md`](docs/GRANT.md) — the case, three milestones with acceptance criteria, a $40k budget, risks, and an honest section on where the Solana-specificity argument is weak.
-- Repo evidence a reviewer can check: 13 tests (`npm test`), CI that fails on a missing artifact, two licences, methodology spec, contribution guide.
+- Repo evidence a reviewer can check: 13 tests (`npm test`), CI that fails on a missing artifact, two licenses, methodology spec, contribution guide.
 - `npm run deploy:check` blocks publishing the fixture dataset, because invented numbers next to real company names would end the project.
 
 ## Commercial

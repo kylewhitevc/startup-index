@@ -91,7 +91,7 @@ Built before applying, and checkable in the repository:
 - Working indexer, two data sources (live and synthetic), deterministic scoring, weekly diff, research cards, static site and JSON API.
 - **Six of six** registered program addresses confirmed on Solana mainnet as executable programs; one previously listed address was removed after verification rejected it.
 - Five projects indexed live from the real GitHub API and mainnet RPC, with a documented coverage gap where a project's code is not in its registered org.
-- Test suite, CI, methodology specification, contribution guide, two licences, and a public corrections policy in the contributing guide.
+- Test suite, CI, methodology specification, contribution guide, two licenses, and a public corrections policy in the contributing guide.
 
 ## 7. Risks
 
