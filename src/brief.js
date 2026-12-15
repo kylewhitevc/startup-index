@@ -136,7 +136,7 @@ export function buildBrief({ source, sample, from, to, current, previous, scores
 
   md.push("## What a subscription adds", "");
   md.push("- Every weekly diff since inception, not just the current window");
-  md.push("- JSON API access to snapshots and scores, with a licence to use them internally");
+  md.push("- JSON API access to snapshots and scores, with a license to use them internally");
   md.push("- Alerts when a project you hold loses program verification or goes quiet");
   md.push("- The evidence table behind every score, per project, on request");
   md.push("");

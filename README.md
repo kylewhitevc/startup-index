@@ -64,7 +64,7 @@ node src/cli.js serve --port 8080
 ```
 data/
   registry.json              editorial layer: projects, orgs, programs, founders
-  fixtures.json              clearly-labelled synthetic dataset (demo only)
+  fixtures.json              clearly-labeled synthetic dataset (demo only)
   verified-programs.json     last on-chain confirmation per program address
   snapshots/<source>/<date>/ one JSON per project per week
   cards/<source>/<id>.md     the research card
